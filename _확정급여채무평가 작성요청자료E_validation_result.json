@@ -1,0 +1,37 @@
+{
+  "file_name": "_확정급여채무평가 작성요청자료E.xls",
+  "validation_date": "2026-01-10T15:23:45.562813",
+  "overall_score": 40,
+  "errors": [
+    {
+      "severity": "CRITICAL",
+      "error_type": "MISSING_SHEET",
+      "sheet_name": "(1-2) 기초자료_퇴직급여",
+      "column": "N/A",
+      "row_numbers": [],
+      "message": "필수 시트 누락: (1-2) 기초자료_퇴직급여",
+      "suggestions": []
+    },
+    {
+      "severity": "CRITICAL",
+      "error_type": "MISSING_COLUMN",
+      "sheet_name": "(2-2) 재직자 명부",
+      "column": "성별",
+      "row_numbers": [],
+      "message": "필수 컬럼 누락: 성별",
+      "suggestions": []
+    },
+    {
+      "severity": "CRITICAL",
+      "error_type": "MISSING_COLUMN",
+      "sheet_name": "(2-3) 퇴직자 및 DC전환자 명부",
+      "column": "성별",
+      "row_numbers": [],
+      "message": "필수 컬럼 누락: 성별",
+      "suggestions": []
+    }
+  ],
+  "warnings": [],
+  "statistics": {},
+  "status": "FAIL"
+}

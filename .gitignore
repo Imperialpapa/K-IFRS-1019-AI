@@ -1,0 +1,33 @@
+# Python types
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+# Note: config.toml might be needed if it contains theme settings, but secrets MUST be ignored.
+# I will keep config.toml but ignore secrets.
+
+# Project specific
+data/*.db
+.gemini/
+.claude/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+temp/
+tmp/
